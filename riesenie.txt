@@ -1,1 +1,2 @@
 URL to my repository is: 
+Command to download repository is: 
