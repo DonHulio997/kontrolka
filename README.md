@@ -11,7 +11,7 @@ Tvojou úlohou je:
    - v súbore `riesenie.txt` doplň:
      - URL tvojho repozitára (riadok `URL to my repository is:`),
      - príkaz, ktorým si k sebe stiahol tento repozitár (riadok `Command to download repository is:`),
-   - do súboru `ssh.jpg` / `ssh.png` / `ssh.jpeg` vlož screenshot s tvojimi SSH/GPG kľúčmi,
+   - do súboru `ssh.jpg` / `ssh.png` / `ssh.jpeg` vlož screenshot s tvojimi SSH/GPG kľúčmi zo stránky <https://github.com/settings/keys>,
    - oba súbory commitni na aktuálnej vetve. Commit message nech je `update`.
 3. Vytvor si vlastný prázdny **public** repozitár s názvom `kontrolka`.
 4. V lokálnom repozitári zmeň URL z môjho repozitára na svoj.
